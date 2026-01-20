@@ -246,6 +246,7 @@ nav {
 .menu__items li {
   padding: 20px 40px;
   transition: 0.5s ease;
+  cursor: pointer;
 }
 .menu__items li a {
   text-transform: uppercase;
@@ -1000,7 +1001,8 @@ h2 {
 }
 .advantages a{
     text-transform: uppercase;
-    background-color: var(--orange);
+    /* background-color: var(--orange); */
+    font-weight: bold;
     color: #333;
     border-color: var(--orange) !important;
     font-size: 16px;
@@ -1238,14 +1240,18 @@ h2 {
 }
 
 .contact-note {
-  font-size: 13px;
+  font-size: 16px;
   opacity: 0.8;
-  color: #b5ffeb;
+  color: var(--orange)
 }
 
 .contact-link {
-  font-size: 14px;
-  color: #b5ffeb;
+  font-size: 16px;
+  color: var(--orange)
+}
+.contact-note:last-child{
+  color: #fff;
+  font-weight: bold;
 }
 
 .contact-bottom {
