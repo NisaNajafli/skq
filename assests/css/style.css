@@ -143,11 +143,12 @@ textarea {
   cursor: pointer;
   transition: 0.3s;
   overflow: hidden;
+  font-size: 16px !important;
 }
 .modal-action:hover {
-  background-color: #fff;
-  border-color: var(--orange);
-  color: var(--orange);
+  background-color: #333;
+  border-color:#333;
+
 }
 
 
@@ -375,7 +376,7 @@ nav {
 }
 
 .btn-default:active:before {
-  background: var(--black);
+  background: #fff;
   transition: background 0.7s;
 }
 .btn-default2 {
@@ -384,7 +385,7 @@ nav {
   position: relative;
   cursor: pointer;
   overflow: hidden;
-  border: 2px solid #fff !important;
+  border: 2px solid var(--orange) !important;
   transition: color 0.5s;
   z-index: 1;
   font-size: 17px;
@@ -396,6 +397,9 @@ nav {
   padding: 0 20px;
   align-items: center;
   justify-content: center;
+}
+.btn-default2:focus{
+  background-color: #fff !important
 }
 .btn-default2:before {
   content: "";
@@ -424,7 +428,7 @@ nav {
 }
 
 .btn-default2:active:before {
-  background: var(--black);
+  background: #fff;
   transition: background 0s;
 }
 
@@ -491,10 +495,17 @@ nav {
   position: relative;
   z-index: 999;
 }
-.custom-prev:hover,
+.swiper-button-prev:hover{
+  color: #fff
+}
+.swiper-button-next:hover{
+color: #fff
+}
+.custom-prev:hover ,
 .custom-next:hover {
   background: rgba(0, 0, 0, 0.85);
 }
+
 .swiper-button-next:after,
 .swiper-button-prev:after {
   font-size: 18px;
